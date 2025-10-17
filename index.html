@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./insdex.css" />
+    <title>Frontend Mentor | Mortgage repayment calculator</title>
+
+    <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+    <style></style>
+  </head>
+  <body>
+    <section class="general_section">
+      <div class="left_section">
+        <div class="headd">
+          <h2 class="headd1">Mortgage Calculator</h2>
+
+          <a href="" class="mkrtali headd2">Clear All</a>
+        </div>
+
+        <div class="nice_button">
+          <label for="" class="mkrtali"> Mortgage Amount </label>
+          <input type="number" name="" id="all_sum" class="chasaweri" />
+          <p class="eror eror1" id="eror1">This filed is request</p>
+        </div>
+
+        <div class="twice_input">
+          <div class="nice_button inp1">
+            <label for="" class="mkrtali"> Mortgage Term </label>
+            <input type="number" name="" id="time_year" class="chasaweri" />
+            <p class="eror eror2" id="eror2">This filed is request</p>
+          </div>
+
+          <div class="nice_button inp2">
+            <label for="" class="mkrtali"> Interest Rate </label>
+            <input
+              type="number"
+              name="procent"
+              id="procent"
+              class="chasaweri"
+            />
+            <p class="eror eror3" id="eror3">This filed is request</p>
+          </div>
+        </div>
+
+        <div class="nice_button">
+          <label for="" class="mkrtali"> Mortgage Type </label>
+          <label for="" class="radio_buttons" id="radio_buttons">
+            <input
+              type="radio"
+              name="tigrana"
+              value="depoziti"
+              id="depoziti"
+            />make a deposit
+          </label>
+
+          <label for="" class="radio_buttons" id="radio_buttons1">
+            <input type="radio" name="tigrana" value="sesxi" id="sesxi" />take
+            out a loan
+          </label>
+          <p class="eror eror4" id="eror4">This filed is request</p>
+        </div>
+
+        <button id="button">
+          <img src="./assets/images/icon-calculator.svg" alt="calcu" />
+          <p>CalculateRepayments</p>
+        </button>
+      </div>
+      <!-- Empty results start -->
+      <div class="right_section">
+        <div class="defolt" id="defolt">
+          <img src="./assets/images/illustration-empty.svg" alt="calculator" />
+          <h2>Results shown here</h2>
+          <p class="about_text">
+            Complete the form and click “calculate repayments” to see what your
+            monthly repayments would be.
+          </p>
+
+          <!-- Empty results end -->
+
+          <!-- Completed results start -->
+        </div>
+        <div class="results" id="results">
+          <h2>Your results</h2>
+          <p class="about_text">
+            Your results are shown below based on the information you provided.
+            To adjust the results, edit the form and click “calculate
+            repayments” again.
+          </p>
+          <div class="results_num">
+            <p class="about_text">Your monthly repayments</p>
+            <p id="mountly_payment" class="mountly_payment"></p>
+            <hr />
+            <p class="about_text">Total you'll repay over the term</p>
+            <p id="total_payment" class="total_payment"></p>
+          </div>
+        </div>
+
+        <!-- Completed results end -->
+      </div>
+    </section>
+    <script src="./index.js"></script>
+  </body>
+</html>
